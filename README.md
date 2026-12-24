@@ -6,8 +6,8 @@ A story game made with Java and JavaFX: a home screen with settings, a prologue,
 | | |
 |---|---|
 | ![Home](screenshots/garden-home.jpg) | ![Outside](screenshots/garden-outside.jpg) |
-| ![Ending](screenshots/garden-true-ending.jpg) | ![Outside](screenshots/garden-level-1.jpg) |
-| ![Outside](screenshots/garden-level-2.jpg) | ![Outside](screenshots/garden-level-3.jpg) |
+| ![Ending](screenshots/garden-true-ending.jpg) | ![Level1](screenshots/garden-level-1.png) |
+| ![Level2](screenshots/garden-level-2.png) | ![Level3](screenshots/garden-level-3.png) |
 
 ## Gameplay / 玩法
 - Level 1: maze / 第 1 关：迷宫
